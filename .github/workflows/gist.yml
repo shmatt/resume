@@ -10,20 +10,8 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v3
 
-    - name: Convert yaml to json 
-      id: yaml2json
-      uses: fabasoad/data-format-converter-action@main
-      with:
-        input: "resume.yml"
-        from: "yaml"
-        to: "json"
-
-    - name: Write json to file
-      uses: DamianReeves/write-file-action@master
-      with:
-        path: resume.json
-        contents: ${{ steps.yaml2json.outputs.output }} 
-        write-mode: overwrite
+    - name: Convert yaml to json
+      run: python3 -c "import yaml,json;json.dump(yaml.safe_load(open('resume.yml')),open('resume.json','w'),indent=2,ensure_ascii=False,default=str)"
 
     - name: Update resume gist
       uses: exuanbo/actions-deploy-gist@v1
