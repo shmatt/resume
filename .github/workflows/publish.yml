@@ -19,6 +19,9 @@ jobs:
       - name: Build resume
         run: npm run build
 
+      - name: Add resume.json
+        run: python3 -c "import yaml,json;json.dump(yaml.safe_load(open('resume.yml')),open('out/resume.json','w'),indent=2,ensure_ascii=False,default=str)"
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
