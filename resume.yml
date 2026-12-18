@@ -7,13 +7,13 @@ meta:
 basics: 
   name: Matt Tew
   label: Senior full-stack developer and founder
-  summary: An Australian full-stack developer with more than 25 years building web applications and leading development teams. I have worked with top agencies on projects for tier 1 clients, and within my own agency in partnership with SME clients and a remote team. I prefer C# and .NET for the backend, TypeScript and Angular for the browser, and AWS for hosting. I have used AI-assisted development since GitHub Copilot launched, and now build and ship production software with AI coding agents, as well as AI features for client platforms. I work remotely from Manila, on Australian hours.
+  summary: An Australian full-stack developer with more than 25 years building web applications and leading development teams. I have worked with top agencies on projects for tier 1 clients, and within my own agency in partnership with SME clients and a remote team. I prefer C# and .NET for the backend, TypeScript and Angular for the browser, and AWS for hosting. I have used AI-assisted development since GitHub Copilot launched, and now build and ship production software with AI coding agents, as well as AI features for client platforms. I work remotely from BGC, Manila, on Australian hours, and am available to oversee Filipino teams in person for Australian companies.
   email: resume.2023@tew.blue
   phone: +61 473 024 362
   image: https://www.gravatar.com/avatar/8efc7b92ab755e97d5e11ec552e79ab5?s=200
   url: https://matt.tew.io
   location:
-    city: Taguig
+    city: Bonifacio Global City (BGC)
     countryCode: PH
     region: Metro Manila
 
@@ -228,12 +228,10 @@ projects:
       - Built over many years; AI integration since 2024.
   - name: Browning runsheets
     summary: A runsheet app for a contracting business, replacing paper runsheets, with an Android kiosk app and Google Maps.
-    startDate: "2026-01"
+    startDate: "2025-10"
     entity: Browning Contractors
-    # CHECK: start date and whether to name the client
   - name: ecp.online
-    # CHECK: when the rebuild started
-    summary: Engagement and payroll platform for Australian contractors, rebuilt on a new platform from 2025
+    summary: Engagement and payroll platform for Australian contractors
     startDate: "2019-07"
     entity: Engage Comply & Pay
     url: https://ecp.online
