@@ -163,6 +163,7 @@ skills:
       - Cloudcannon
       - Appveyor
       - Subversion
+      - PostgreSQL
       - MySQL
       - SQL Server
       - MongoDB
