@@ -58,7 +58,6 @@ work:
       - Built that platform to run the agency from specification to invoice. It holds specifications and tests, a prioritised work pile with delivery projections, and a weekly flow from development to production.
       - Integrated it with Xero for retainers, time tracking and invoicing, including hosting and domain charges passed through to clients.
       - Gave it an MCP server, so AI agents take work, follow its specification, log time and move it through to production, with deployments triggered through GitHub Actions.
-      - Delivered FrameAssist, an AI recommendations engine inside a retail POS, from proposal to production in 2026.
       - Run hosting and deployments on AWS (ECS, RDS, CloudFront, S3) with Pulumi and GitHub Actions, across separate staging and production accounts per client.
           
   - name: AwayTeam
