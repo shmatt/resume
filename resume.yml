@@ -7,7 +7,12 @@ meta:
 basics: 
   name: Matt Tew
   label: Senior full-stack developer and founder
-  summary: An Australian full-stack developer with more than 25 years building web applications and leading development teams. I have worked with top agencies on projects for tier 1 clients, and within my own agency in partnership with SME clients and a remote team. I prefer C# and .NET for the backend, TypeScript and Angular for the browser, and AWS for hosting. I have used AI-assisted development since GitHub Copilot launched, and now build and ship production software with AI coding agents, as well as AI features for client platforms. I work remotely from BGC, Manila, on Australian hours, and am available to oversee Filipino teams in person for Australian companies.
+  summary: |-
+    An Australian full-stack developer with more than 25 years building web applications and leading development teams. I have worked with top agencies on projects for tier 1 clients, and within my own agency in partnership with SME clients and a remote team.
+
+    I prefer C# and .NET for the backend, TypeScript and Angular for the browser, and AWS for hosting. I have used AI-assisted development since GitHub Copilot launched, and now build and ship production software with AI coding agents, as well as AI features for client platforms.
+
+    I work remotely from BGC, Manila, on Australian hours, and am available to oversee Filipino teams in person for Australian companies.
   email: resume.2023@tew.blue
   phone: +61 473 024 362
   image: https://www.gravatar.com/avatar/8efc7b92ab755e97d5e11ec552e79ab5?s=200

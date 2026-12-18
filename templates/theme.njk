@@ -517,7 +517,7 @@
       <img src="{{ basics.image }}" alt="{{ basics.name }}" class="picture">
       <h1>{{ basics.name }}</h1>
       <h2>{{ basics.label }}</h2>
-      <p class="summary">{{ basics.summary }}</p>
+      {% for para in basics.summary.split("\n\n") %}<p class="summary">{{ para }}</p>{% endfor %}
       <address>
         <ul>
           <li class="location">{{ basics.location.city }}, {{ basics.location.region }}</li>
