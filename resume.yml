@@ -6,15 +6,15 @@ meta:
 
 basics: 
   name: Matt Tew
-  label: CEO & Web developer
-  summary: An Australian full stack developer with 20+ years experience building web applications and leading development teams. Have worked both with top agencies working on projects for tier 1 clients, and within my own boutique agency in partnership with SME clients and a diverse team. I am flexible, but prefer C# within dotnet for backend, Typescript within Angular for the browser, and Jamstack for content.
+  label: Senior full-stack developer and founder
+  # CHECK: "Since 2025" for AI coding agents
+  summary: An Australian full-stack developer with more than 25 years building web applications and leading development teams. I have worked with top agencies on projects for tier 1 clients, and within my own agency in partnership with SME clients and a remote team. I prefer C# and .NET for the backend, TypeScript and Angular for the browser, and AWS for hosting. Since 2025 I have built and shipped production software with AI coding agents, and built AI features into client platforms. I work remotely from Manila, on Australian hours.
   email: resume.2023@tew.blue
   phone: +61 473 024 362
   image: https://www.gravatar.com/avatar/8efc7b92ab755e97d5e11ec552e79ab5?s=200
   url: https://matt.tew.io
+  # CHECK: street address removed (it was the old Uptown Parksuites one); city is enough on a public resume.
   location:
-    address: 31G Tower 2 Uptown Parksuites
-    postalCode: "1634"
     city: Taguig
     countryCode: PH
     region: Metro Manila
@@ -49,10 +49,26 @@ work:
     startDate: "2000-02"
     summary: Intellis has been building websites, communication systems, and enterprise software for Australian businesses since 2000.
     highlights:
-      - Built and managed web sites and applications for numerous SME clients.
-      - Have managed a team of up to 25 internal developers at a time.
-      - Have established solid and loyal relationships with clients spanning many years.
+      - Built and maintained websites and applications for many SME clients, several of them for more than five years.
+      - Managed a team of up to 25 developers at a time.
+      - Moved the agency's development to AI coding agents (Claude Code), with each project's work, specifications and tests driven from Entuent. A small team now delivers what used to take several developers.
+      - Delivered FrameAssist, an AI recommendations engine inside a retail POS, from proposal to production in 2026.
+      - Run hosting and deployments on AWS (ECS, RDS, CloudFront, S3) with Pulumi and GitHub Actions, across separate staging and production accounts per client.
           
+  - name: Entuent
+    location: Melbourne, Australia
+    description: Work management and billing for software agencies
+    position: Founder & developer
+    url: https://entuent.app
+    # CHECK: start date
+    startDate: "2019-01"
+    summary: Entuent runs a software agency's work from specification to invoice. It is the platform Intellis itself runs on.
+    highlights:
+      - Specifications, tests, a prioritised work pile with delivery projections, and a week-by-week flow from development to production.
+      - Retainers, time tracking and invoicing integrated with Xero, including hosting and domain charges passed through to clients.
+      - An MCP server, so AI agents take work, follow its specification, log time and move it through to production.
+      - Deployments triggered from the work flow through GitHub Actions.
+
   - name: AwayTeam
     location: Melbourne, Australia and Manila, Philippines
     description: Full time overseas staffing for Australian business
@@ -115,6 +131,16 @@ skills:
       - Markdown
       - Eleventy
       - Statiq
+  - name: AI development
+    level: Expert
+    keywords:
+      - Claude Code and AI coding agents
+      - Anthropic API
+      - Model Context Protocol (MCP) servers
+      - Agent workflows and orchestration
+      - OpenAI API
+      - Speech (ElevenLabs, speech to text)
+      - Structured decision models (TypeSafe Jev)
   - name: Application development
     level: Competent
     keywords:
@@ -139,6 +165,8 @@ skills:
       - Github
       - Codespaces
       - Github Actions
+      - Pulumi
+      - Tailscale
       - Bitbucket Pipelines 
       - Cloudcannon
       - Appveyor
@@ -152,7 +180,7 @@ skills:
   - name: Cloud and APIs
     level: Expert
     keywords:
-      - AWS
+      - AWS (ECS, RDS, CloudFront, S3, Cognito)
       - Google Cloud
       - Google APIs
       - OpenAI
@@ -202,8 +230,23 @@ projects:
     startDate: "2020-10"
     entity: Frame Today
     url: https://frametoday.com.au
+    highlights:
+      - FrameAssist, an AI recommendations engine that suggests framing options to store staff. Proposed in February 2026 and in production in July 2026.
+      - A 3D visualisation engine that builds frames on the server and publishes its packages to npm.
+  - name: Oni and tew.app
+    summary: A personal AI assistant and task platform, used daily. Voice and AR glasses (Rokid), Android and DeX apps, phone and SMS lines, and an MCP server that lets AI agents act across email, calendar, tasks and home devices.
+    startDate: "2024-01"
+    entity: Personal
+    url: https://tew.app
+    # CHECK: start date
+  - name: Browning runsheets
+    summary: A runsheet app for a contracting business, replacing paper runsheets, with an Android kiosk app and Google Maps.
+    startDate: "2026-01"
+    entity: Browning Contractors
+    # CHECK: start date and whether to name the client
   - name: ecp.online
-    summary: Engagement and payroll platform for Australian contractors
+    # CHECK: when the rebuild started
+    summary: Engagement and payroll platform for Australian contractors, rebuilt on a new platform from 2025
     startDate: "2019-07"
     entity: Engage Comply & Pay
     url: https://ecp.online
