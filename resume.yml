@@ -176,7 +176,10 @@ skills:
       - AWS (ECS, RDS, CloudFront, S3, Cognito)
       - Google Cloud
       - Google APIs
+      - Google Maps
+      - Anthropic
       - OpenAI
+      - ElevenLabs
       - Azure
       - Cloudflare
       - Google Workspaces
@@ -184,6 +187,9 @@ skills:
       - Eway
       - Xero
       - Twilio
+      - Slack
+      - GitHub
+      - Porkbun
       - REA & Domain
       - Australian Business Register
       - SBR
