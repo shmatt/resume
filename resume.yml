@@ -191,6 +191,7 @@ skills:
       - Porkbun
       - REA & Domain
       - Australian Business Register
+      - PPSR
       - SBR
   - name: Networking and IT
     level: Competent
@@ -237,6 +238,10 @@ projects:
     url: https://tew.app
     highlights:
       - Built over many years; AI integration since 2024.
+  - name: Rentafill
+    summary: An equipment hire management platform covering rentals, assets, customers, online signing of hire agreements, PPSR registrations, Xero invoicing and Eway payments.
+    startDate: "2024-08"
+    entity: Rentafill
   - name: Browning runsheets
     summary: A runsheet app for a contracting business, replacing paper runsheets, with an Android kiosk app and Google Maps.
     startDate: "2025-10"
