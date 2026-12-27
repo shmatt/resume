@@ -32,9 +32,8 @@ basics:
     - network: Medium
       username: matt-tew
       url: https://medium.com/@matt-tew
-    - network: Mastodon
-      username: matt@tew.social
-      url: https://tew.social/@matt
+    - network: Signal
+      username: tew.10
     - network: Twitter
       username: shmatt
       url: https://twitter.com/shmatt

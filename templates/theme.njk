@@ -295,6 +295,10 @@
     .basics .profiles > .mastodon:before {
       content: "\f4f6";
     }
+
+    .basics .profiles > .signal:before {
+      content: "\e663";
+    }
     
     .basics .profiles > .twitter:before {
       content: "\f099";
@@ -538,7 +542,7 @@
         {% for profile in basics.profiles %}
         <div class="{{ profile.network | slugify }}">
           <dt class="network">{{ profile.network }}</dt>
-          <dd class="username"><a href="{{ profile.url }}" class="url">{{ profile.username }}</a></dd>
+          <dd class="username">{% if profile.url %}<a href="{{ profile.url }}" class="url">{{ profile.username }}</a>{% else %}{{ profile.username }}{% endif %}</dd>
         </div>
         {% endfor %}
       </ul>
